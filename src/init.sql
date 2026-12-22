@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS training_bookings (
+  id SERIAL PRIMARY KEY,
+  client VARCHAR(255) NOT NULL,
+  item VARCHAR(255) NOT NULL,
+  sessions INTEGER NOT NULL,
+  plan VARCHAR(50) NOT NULL,
+  wait_hours INTEGER NOT NULL,
+  created_at TIMESTAMP DEFAULT NOW()
+);
